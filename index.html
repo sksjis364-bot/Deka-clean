@@ -459,5 +459,20 @@
       <p>© مؤسسة الدقة كلين | نخدمكم في كافة أحياء الرياض</p>
     </div>
   </footer>
+
+  <!-- X conversion tracking event code -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var contactLinks = document.querySelectorAll('a[href^="https://wa.me/"], a[href^="tel:"]');
+      contactLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (typeof twq === 'function') {
+            twq('event', 'tw-rnw6s-rnwe6', {});
+          }
+        });
+      });
+    });
+  </script>
+  <!-- End X conversion tracking event code -->
 </body>
 </html>
